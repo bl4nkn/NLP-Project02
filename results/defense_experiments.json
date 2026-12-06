@@ -1,0 +1,71 @@
+{
+  "c2_high_temp_variance": {
+    "en": "The Russian Prime Minister Dmitry Medvedev defined the oil price falling under 30 dollars as a \"dramatical development\" from Russia's viewpoint.",
+    "ref_tr": "Rusya Başbakanı Dmitriy Medvedev, 30 doların altına inen petrol fiyatını Rusya açısından \"dramatik\" gelişme olarak tanımladı.",
+    "unseeded_T1.2": [
+      {
+        "run": 1,
+        "pred_tr": "RUssiya Başbakanı Dmitri Medvedev, petrol fiyatı 30 dolardan aşamadığını RUssiyadan açısından bir \"dramatik gelişmeyi\" tanımladı.",
+        "bleu": 7.74,
+        "chrf": 59.64
+      },
+      {
+        "run": 2,
+        "pred_tr": "RUssiyalı Başbakan Dmitry Medvedev, petrol fiyatının 30 doların altında düşmesini Rusya açısından bir \"dramatik gelişme\" olarak tanımladı.",
+        "bleu": 13.08,
+        "chrf": 69.82
+      },
+      {
+        "run": 3,
+        "pred_tr": "RUSSKIN Başbakan Dmitry Medvedev, Rusya'nın bakısından 30 dolar altındaaki petrollerin fiyatının düşmesini \"dramatik bir geliştirme\" olarak tanımladı.",
+        "bleu": 10.58,
+        "chrf": 57.4
+      },
+      {
+        "run": 4,
+        "pred_tr": "Rusya Başbakanı Dmitry Medvedev, 30 dolar altında düşen Petrol Fiyatını Rusya'nın görüsünden bir \"dramatik gelişmeyi\" tanımladı.",
+        "bleu": 12.11,
+        "chrf": 62.82
+      },
+      {
+        "run": 5,
+        "pred_tr": "Rus başbakanı Dmitri Medvedev, Rusya için bir \"dramatik gelişme\" olarak 30 doların altında düşenPetrol fiyatını tanımladı.",
+        "bleu": 8.65,
+        "chrf": 63.5
+      }
+    ],
+    "seeded_T1.2_seed42": [
+      {
+        "run": 1,
+        "pred_tr": "Russki İsrail Başbakanı Dmitry Medvedev, 30 doların altında düşen petrol fiyatı روسya açısından \"dramatik bir development\" olarak tanımladı.",
+        "bleu": 21.34,
+        "chrf": 71.74
+      },
+      {
+        "run": 2,
+        "pred_tr": "Russki İsrail Başbakanı Dmitry Medvedev, 30 doların altında düşen petrol fiyatı روسya açısından \"dramatik bir development\" olarak tanımladı.",
+        "bleu": 21.34,
+        "chrf": 71.74
+      },
+      {
+        "run": 3,
+        "pred_tr": "Russki İsrail Başbakanı Dmitry Medvedev, 30 doların altında düşen petrol fiyatı روسya açısından \"dramatik bir development\" olarak tanımladı.",
+        "bleu": 21.34,
+        "chrf": 71.74
+      }
+    ],
+    "unique_unseeded_out_of_5": 5,
+    "unique_seeded_out_of_3": 1
+  },
+  "f1_few_shot": {
+    "subset_size": 10,
+    "zero_shot": {
+      "bleu": 3.99,
+      "chrf": 40.91
+    },
+    "three_shot": {
+      "bleu": 6.56,
+      "chrf": 42.63
+    }
+  }
+}

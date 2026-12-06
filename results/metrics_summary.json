@@ -1,0 +1,111 @@
+{
+  "config": {
+    "model": "qwen2.5:7b",
+    "quantization": "Q4_K_M",
+    "ollama_version": "0.40.19",
+    "seed": 42,
+    "num_ctx": 2048,
+    "temperatures": [
+      0.1,
+      0.7,
+      1.2
+    ],
+    "bertscore_model": "bert-base-multilingual-cased"
+  },
+  "by_temperature": {
+    "0.1": {
+      "corpus": {
+        "bleu": 10.01,
+        "chrf": 43.25,
+        "meteor": 32.79,
+        "meteor_0_1": 0.3279,
+        "bleu_bp": 1.0,
+        "bleu_precisions": [
+          37.88,
+          14.29,
+          6.21,
+          2.98
+        ],
+        "bertscore_f1": 80.04,
+        "bertscore_f1_0_1": 0.8004
+      },
+      "runtime": {
+        "mean_latency_sec": 2.8,
+        "total_latency_sec": 420.0,
+        "mean_prompt_tokens": 80.87,
+        "mean_output_tokens": 42.57,
+        "mean_en_words": 19.71,
+        "mean_pred_tr_words": 15.43,
+        "mean_ref_tr_words": 14.77
+      }
+    },
+    "0.7": {
+      "corpus": {
+        "bleu": 9.75,
+        "chrf": 42.71,
+        "meteor": 32.07,
+        "meteor_0_1": 0.3207,
+        "bleu_bp": 1.0,
+        "bleu_precisions": [
+          37.26,
+          13.74,
+          6.03,
+          2.93
+        ],
+        "bertscore_f1": 78.9,
+        "bertscore_f1_0_1": 0.789
+      },
+      "runtime": {
+        "mean_latency_sec": 3.15,
+        "total_latency_sec": 472.6,
+        "mean_prompt_tokens": 80.87,
+        "mean_output_tokens": 42.33,
+        "mean_en_words": 19.71,
+        "mean_pred_tr_words": 15.11,
+        "mean_ref_tr_words": 14.77
+      }
+    },
+    "1.2": {
+      "corpus": {
+        "bleu": 9.25,
+        "chrf": 39.65,
+        "meteor": 29.78,
+        "meteor_0_1": 0.2978,
+        "bleu_bp": 1.0,
+        "bleu_precisions": [
+          36.4,
+          12.95,
+          5.63,
+          2.75
+        ],
+        "bertscore_f1": 77.9,
+        "bertscore_f1_0_1": 0.779
+      },
+      "runtime": {
+        "mean_latency_sec": 3.684,
+        "total_latency_sec": 552.6,
+        "mean_prompt_tokens": 80.87,
+        "mean_output_tokens": 46.72,
+        "mean_en_words": 19.71,
+        "mean_pred_tr_words": 14.39,
+        "mean_ref_tr_words": 14.77
+      }
+    }
+  },
+  "signatures": {
+    "bleu": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrf": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "meteor": "nltk.translate.meteor_score.single_meteor_score (lowercase word_tokenize, mean over corpus)",
+    "bertscore": "bert-score (model=bert-base-multilingual-cased, lang=tr, rescale_with_baseline=False)"
+  },
+  "prediction_divergence": {
+    "0.1_vs_0.7": {
+      "changed_count": 141,
+      "changed_pct": 94.0
+    },
+    "0.1_vs_1.2": {
+      "changed_count": 145,
+      "changed_pct": 96.7
+    }
+  }
+}

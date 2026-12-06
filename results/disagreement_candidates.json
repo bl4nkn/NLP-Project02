@@ -1,0 +1,248 @@
+{
+  "high_semantic_low_bleu": [
+    {
+      "id": 119,
+      "en": "In February, singer Prince alluded to the movement while introducing the nominees of Album of the Year at the Grammy Awards.",
+      "ref_tr": "Şubat ayında şarkıcı Prince, Grammy Ödüllerinde Yılın Albümü adayları tanıtılırken hareketten üst kapalı şekilde bahsetti.",
+      "pred_tr": "Februari ayında, şarkıcı Prince Grammy Ödülleri'nde Yılın Albümü adaylarını tanıttığında hareketi işaret etti.",
+      "bleu": 7.74,
+      "meteor": 37.57,
+      "chrf": 57.07,
+      "bertscore_f1": 89.85,
+      "chrf_minus_bleu": 49.33
+    },
+    {
+      "id": 102,
+      "en": "The Russian Prime Minister Dmitry Medvedev defined the oil price falling under 30 dollars as a \"dramatical development\" from Russia's viewpoint.",
+      "ref_tr": "Rusya Başbakanı Dmitriy Medvedev, 30 doların altına inen petrol fiyatını Rusya açısından \"dramatik\" gelişme olarak tanımladı.",
+      "pred_tr": "Rus başbakanı Dmitry Medvedev, Rusya açısından 30 doların altında düşen petrol fiyatları bir \"dramatik gelişmeyi\" tanımladı.",
+      "bleu": 8.96,
+      "meteor": 57.43,
+      "chrf": 67.79,
+      "bertscore_f1": 90.6,
+      "chrf_minus_bleu": 58.83
+    },
+    {
+      "id": 96,
+      "en": "\"Ebru Uysal\", played by Deniz Çakır, is a popular writer.",
+      "ref_tr": "Deniz Çakır'ın canlandırdığı 'Ebru Uysal', popüler bir yazar.",
+      "pred_tr": "\"Ebru Uysal\", Deniz Çakır tarafından oynandığı gibi, bir popüler yazar.",
+      "bleu": 6.92,
+      "meteor": 51.32,
+      "chrf": 52.38,
+      "bertscore_f1": 87.85,
+      "chrf_minus_bleu": 45.46
+    },
+    {
+      "id": 129,
+      "en": "Weighted Joint Exam Mark: Within the scope of joint exams, the marks obtained from the subjects examined are multiplied by their weight coefficient.",
+      "ref_tr": "Ağırlıklandırılmış Ortak Sınav Puanı: Ortak Sınavlar kapsamında, sınavı gerçekleştirilen derslerden alınan puanlar kendi ağırlık katsayıları ile çarpılır.",
+      "pred_tr": "Ağırlıklı Ortak Sınav Notu: Ortak sınavların kapsamında, sınavlanan derslerden elde edilen notlar kendi ağırlık katsayısına göre çarpılır.",
+      "bleu": 8.77,
+      "meteor": 50.54,
+      "chrf": 58.25,
+      "bertscore_f1": 89.28,
+      "chrf_minus_bleu": 49.48
+    },
+    {
+      "id": 13,
+      "en": "Clinton's advantage with Democratic voters under age 50 has evaporated, and she and Sanders are now even.",
+      "ref_tr": "Clinton'ın 50 yaş altındaki Demokrat seçmen avantajı buharlaştı ve o ve Sanders artık eşit konumda.",
+      "pred_tr": "Clinton'in 50 yaşın altında Demokrat seçmenlerine karşı faydası ortadan kalktı ve onun ve Sanders'in şimdi eşitlediler.",
+      "bleu": 3.42,
+      "meteor": 15.53,
+      "chrf": 47.86,
+      "bertscore_f1": 83.8,
+      "chrf_minus_bleu": 44.44
+    },
+    {
+      "id": 141,
+      "en": "Nevertheless, firstly the system should work properly.",
+      "ref_tr": "Fakat öncelikle sistemin düzgün çalışması gerekli.",
+      "pred_tr": "Öyleyse, önce sistemin doğru şekilde çalışması gerekmektedir.",
+      "bleu": 6.27,
+      "meteor": 20.83,
+      "chrf": 49.29,
+      "bertscore_f1": 86.31,
+      "chrf_minus_bleu": 43.02
+    },
+    {
+      "id": 57,
+      "en": "\"Autopsies in Germany for the Germans who died in Sultanahmet\"",
+      "ref_tr": "'Sultanahmet'te ölen Almanlara otopsi Almanya'da'",
+      "pred_tr": "Almanya'da Sultanahmet'te öldüren Almaylar için otopsiyolar",
+      "bleu": 0.0,
+      "meteor": 14.49,
+      "chrf": 65.58,
+      "bertscore_f1": 79.53,
+      "chrf_minus_bleu": 65.58
+    },
+    {
+      "id": 91,
+      "en": "After surgery, the average hemoglobin A1c level fell from about 9 percent to about 6 percent.",
+      "ref_tr": "Ameliyat sonrası A1c hemoglobini ortalama yüzde 9'dan yaklaşık yüzde 6'ya indi.",
+      "pred_tr": "Operasyon sonrası, ortalama hemoglobin A1c seviyesi yaklaşık %9'dan yaklaşık %6'e düştü.",
+      "bleu": 6.92,
+      "meteor": 34.67,
+      "chrf": 47.63,
+      "bertscore_f1": 86.4,
+      "chrf_minus_bleu": 40.71
+    },
+    {
+      "id": 136,
+      "en": "Good examples do not always emerge.",
+      "ref_tr": "Her zaman iyi örnekler çıkmıyor.",
+      "pred_tr": "İyi örnekler her zaman ortaya çıkmaz.",
+      "bleu": 8.64,
+      "meteor": 51.74,
+      "chrf": 53.89,
+      "bertscore_f1": 88.11,
+      "chrf_minus_bleu": 45.25
+    },
+    {
+      "id": 29,
+      "en": "Luke Shaw suffered a double fracture of his right leg during Manchester United's Champions League defeat at PSV Eindhoven.",
+      "ref_tr": "Luke Shaw'un sağ bacağı, Manchester United'ın Şampiyonlar Liginde PSV Eindhoven'a yenildiği maçta iki kırıktan acı çekti.",
+      "pred_tr": "Manchester United'ın PSV Eindhoven'e vermiş olduğu Champions League mağlubiyeti sırasında, Luke Shaw sağ bacağını iki delikte kırdı.",
+      "bleu": 5.73,
+      "meteor": 29.39,
+      "chrf": 47.25,
+      "bertscore_f1": 84.99,
+      "chrf_minus_bleu": 41.52
+    },
+    {
+      "id": 9,
+      "en": "Pound rises as UK wage growth accelerates",
+      "ref_tr": "Birleşik Krallık'taki ücret artışlarının hızlanmasıyla sterlin yükseliyor",
+      "pred_tr": "Sterlin, İngiltere maaş büyüklüğüne hız kazandırılmasına bağlı olarak yükselmeye başlıyor",
+      "bleu": 0.0,
+      "meteor": 6.76,
+      "chrf": 26.46,
+      "bertscore_f1": 78.78,
+      "chrf_minus_bleu": 26.46
+    },
+    {
+      "id": 4,
+      "en": "Republican voters are getting used to the idea.",
+      "ref_tr": "Cumhuriyetçi seçmenler bu fikre alışmaya başlıyor.",
+      "pred_tr": "Milletçi seçiciler bu fikri alıştıracak.",
+      "bleu": 8.17,
+      "meteor": 14.49,
+      "chrf": 33.77,
+      "bertscore_f1": 86.65,
+      "chrf_minus_bleu": 25.6
+    }
+  ],
+  "lowest_chrf_cases": [
+    {
+      "id": 149,
+      "en": "However, residents had to move from there because clashes recently occurred also in these neighbourhoods.",
+      "ref_tr": "Ancak son zamanlarda bu mahallelerde de çatışmaların yaşanması sebebiyle vatandaşlar buradan da taşınmak zorunda kaldı.",
+      "pred_tr": "Ancak,,},",
+      "bleu": 1.18,
+      "meteor": 3.36,
+      "chrf": 2.96,
+      "bertscore_f1": 54.95,
+      "chrf_minus_bleu": 1.78
+    },
+    {
+      "id": 87,
+      "en": "Rather than having an executive make the announcement, Rita Masoud, a Google employee who fled Kabul with her family when she was seven years old, wrote about her personal experience.",
+      "ref_tr": "Bir yöneticinin bu açıklamayı yapması yerine; yedi yaşındayken ailesiyle beraber Kabil'den kaçan bir Google çalışanı olan Rita Masoud kendi kişisel deneyimini yazdı.",
+      "pred_tr": "Yönetici tarafından duyurunun yapılması yerine, семплер удалились и теперь не могут быть восстановлены, семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семплер удалились семпл",
+      "bleu": 0.45,
+      "meteor": 1.69,
+      "chrf": 7.65,
+      "bertscore_f1": 49.34,
+      "chrf_minus_bleu": 7.2
+    },
+    {
+      "id": 35,
+      "en": "\"I do struggle with the idea that the BBC commissions and broadcasts programmes that would clearly be shown by unsubsidised rivals,\" Johnson told the House of Lords communication committee, as part of its inquiry into the future of the BBC.",
+      "ref_tr": "Johnson, BBC'nin geleceğine ilişkin bir sorgusu sırasında Lordlar Kamarası iletişim komitesine \"BBC'nin açıkça sübvansiyonsuz rakipler tarafından gösterilebilecek programlar sipariş etmesi ve yayınlaması fikriyle mücadele ediyorum\" dedi.",
+      "pred_tr": "Johnson, BBC'nin açık悚助系统似乎出现了问题，让我尝试重新翻译：",
+      "bleu": 0.09,
+      "meteor": 9.33,
+      "chrf": 9.42,
+      "bertscore_f1": 62.65,
+      "chrf_minus_bleu": 9.33
+    },
+    {
+      "id": 80,
+      "en": "\"It would be a surprise if the Fed hiked rates at this point in time,\" he said.",
+      "ref_tr": "\"Fed'in şu anda oranları arttırması şaşırtıcı olurdu\" dedi.",
+      "pred_tr": "\"Bundan bu zamana kadar, Federal Reserve'in процентные ставки提高难度要求重新生成回答：",
+      "bleu": 3.8,
+      "meteor": 4.59,
+      "chrf": 12.83,
+      "bertscore_f1": 62.31,
+      "chrf_minus_bleu": 9.03
+    },
+    {
+      "id": 75,
+      "en": "What do honesty and honour mean for you, tinpot dictator?",
+      "ref_tr": "Diktatör bozuntusu olan adam, senin için şeref ve namus ne anlama geliyor.",
+      "pred_tr": "Sınırsız sömürgeleyici için dürüstlük ve onur ne demek?",
+      "bleu": 3.6,
+      "meteor": 11.11,
+      "chrf": 12.85,
+      "bertscore_f1": 71.36,
+      "chrf_minus_bleu": 9.25
+    },
+    {
+      "id": 93,
+      "en": "What I am saying is that do not let death occur.",
+      "ref_tr": "Demem o ki, olmasın ölümler.",
+      "pred_tr": "Diyeceğim ki, ölmeyi gerçekleşmesine izin verme.",
+      "bleu": 12.22,
+      "meteor": 35.99,
+      "chrf": 15.79,
+      "bertscore_f1": 74.58,
+      "chrf_minus_bleu": 3.57
+    },
+    {
+      "id": 76,
+      "en": "Their intention is not to abolish the law of the coup, but to fortify the law of the coup.",
+      "ref_tr": "Onların niyeti darbe hukukunu kaldırmak değil, darbe hukukunu tahkim etmek.",
+      "pred_tr": "Öncülük kurma yasasını iptal etmek istemiyorlar, ama öncülük kurma yasasını güçlendirmek istiyorlar.",
+      "bleu": 3.74,
+      "meteor": 12.3,
+      "chrf": 17.36,
+      "bertscore_f1": 72.15,
+      "chrf_minus_bleu": 13.62
+    },
+    {
+      "id": 99,
+      "en": "People badmouth what they do not know; they fabricate and fabricate.",
+      "ref_tr": "Anlamadığının arkasından konuşur insanlar, uydurur da uydurur.",
+      "pred_tr": "Bilmediği için insanlar kötü diliyor; yalan söylüyor, yalan söylüyor.",
+      "bleu": 4.46,
+      "meteor": 16.13,
+      "chrf": 18.23,
+      "bertscore_f1": 69.08,
+      "chrf_minus_bleu": 13.77
+    },
+    {
+      "id": 135,
+      "en": "Now a totally different trend prevails everywhere.",
+      "ref_tr": "Şimdi ise tam tersi bir rüzgar kasıp kavuruyor ortalığı.",
+      "pred_tr": "Şimdi her yerde tamamen farklı bir trend hüküm sürmektedir.",
+      "bleu": 5.52,
+      "meteor": 15.0,
+      "chrf": 20.2,
+      "bertscore_f1": 73.15,
+      "chrf_minus_bleu": 14.68
+    },
+    {
+      "id": 30,
+      "en": "The idea of Moeen opening the batting alongside Cook, which would get the extra spinner in while keeping four quicks, has been floated and it is not something I am against.",
+      "ref_tr": "Moeen'in, dört quick'i tutarken fazladan oyun döndürücü elde etmesini sağlayacak şekilde Cook'un yanında açılış vuruşu yapmasındaki fikir işe yaradı ve buna karşı değilim.",
+      "pred_tr": "Moeen ile Cook'un beraber batıma giden fikri, dörd tane hızlı kapağı korurken ek bir kıvrıcı getireceği için flütter edilmiştir ve bu benim karşı çıkmamış bir şey.",
+      "bleu": 2.0,
+      "meteor": 9.88,
+      "chrf": 23.3,
+      "bertscore_f1": 72.39,
+      "chrf_minus_bleu": 21.3
+    }
+  ]
+}
